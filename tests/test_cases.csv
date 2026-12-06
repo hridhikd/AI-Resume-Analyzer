@@ -1,0 +1,9 @@
+
+Test ID,Test Case,Expected Result,Status
+TC01,Upload PDF resume,Resume text extracted,Pass
+TC02,Upload DOCX resume,Resume text extracted,Pass
+TC03,Extract technical skills,Skills displayed,Pass
+TC04,Calculate job matching,Match scores displayed,Pass
+TC05,Generate learning roadmap,Missing skills roadmap displayed,Pass
+TC06,Download PDF report,PDF report downloaded,Pass
+TC07,Upload resume without technical skills,No skills warning displayed,Pending
